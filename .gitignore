@@ -1,0 +1,21 @@
+# Virtual Environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# SQLite database
+*.db
+
+# VS Code settings (optional)
+.vscode/
+
+# Graphviz output images (optional)
+*.png
+
+# Logs
+*.log
